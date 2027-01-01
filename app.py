@@ -1,3 +1,3 @@
-print("1")
+print("one")
 print("2")
 print("3")
